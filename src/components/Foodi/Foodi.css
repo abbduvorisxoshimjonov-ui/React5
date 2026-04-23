@@ -1,0 +1,24 @@
+.fodi_title{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 200px;
+}
+.fodi_text{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+a{
+    color: #555555;
+}
+.fodi_p{
+    color: #555555;
+}
+.fodi_nav{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.foodi_svg2{
+    width: 100px;
+}

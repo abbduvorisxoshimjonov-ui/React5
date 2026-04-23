@@ -1,0 +1,15 @@
+.sto_cardss{
+    display: flex;
+    width: 550px;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 70px;
+}
+.cul_title{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.stor_h1{
+    font-size: 45px;
+}

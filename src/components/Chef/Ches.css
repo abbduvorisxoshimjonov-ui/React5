@@ -1,0 +1,55 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.chef_img{
+    width: 600px;
+    height: 600px;
+    margin-top: 50px;
+      
+}
+.chef_box{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: 80px;  
+    
+
+}
+.chef_text{
+    display: flex;
+    gap: 10px;
+}
+.chef_images10{
+    width: 50px;
+    height: 50px;
+    align-items: center;
+}
+.chef_images11{
+    width: 57px;
+    height: 57px;
+}
+.chef_imageslar{
+    display: flex;
+    align-items: center;
+}
+.chef_fot{
+    display: flex;
+}
+.chef_spac{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.chef_h33{
+    color: #FF6868;
+    margin-top: 60px;
+}
+.chef_main{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 5px;
+}

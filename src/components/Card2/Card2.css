@@ -1,0 +1,41 @@
+.salat_img{
+    width: 180px;
+    height: 180px;
+    display: flex;
+    margin: auto;
+    
+}
+.salat_card{
+    box-shadow: 2px 9px 42px 0px #00000014;
+    width: 300px;
+    border-radius: 40px;
+    height: 400px;
+    
+}
+.salat_h3{
+    padding-left: 50px;
+}
+.text{
+    display: flex;
+    padding-left: 50px;
+    align-items: center;
+    gap: 120px;
+}
+.salat_images{
+    background-color: #39DB4A;
+    display: flex;
+    margin-left: 245px;
+border-top-right-radius: 37.5px;
+border-bottom-left-radius: 42.5px;
+padding: 15px;
+
+}
+.imagess19{
+    background-color: red;
+}
+.card2_text{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 15px;
+}

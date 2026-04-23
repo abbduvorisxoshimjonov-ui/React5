@@ -1,0 +1,62 @@
+.dive_h1{
+    font-size: 45px;
+}
+span{
+    color: #39DB4A;
+}
+.dive_p{
+    color: #4A4A4A;
+}
+.dive_btn{
+    width: 100px;
+    padding: 10px 15px;
+    border-radius: 40px;
+    border: none;
+    background-color: #39DB4A;
+    color: white;
+}
+.dive_img{
+    width: 20px;
+    padding: 8px;
+    border: none;
+
+    
+}
+.mini_box{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.dive_box{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.imagess{
+    width: 430px;
+   
+}
+.ota2{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 50px;
+}
+.texts{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.box10{
+    position: relative;
+     border: 1px solid #39DB4A;
+    background-color: #39DB4A;
+    border-radius: 500px;
+
+}
+.imagess1{
+    position: absolute;
+    margin-left: -150px;
+    width: 300px;
+    
+}

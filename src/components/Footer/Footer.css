@@ -1,0 +1,29 @@
+.fot_img {
+  background-color: #e0fde3;
+  padding: 10px;
+  border-radius: 50%;
+}
+.facebook {
+  padding: 9px 14px;
+}
+.fot_img:hover {
+  background-color: #39db4a;
+}
+.twitter{
+    padding: 10px 10px;
+}
+.youtube{
+    padding: 11px 10px;
+}
+.foter{
+    display: flex;
+    align-items: center;
+    width: 700px;
+    justify-content: space-between;
+    margin-left: 126px;
+    margin-top: 90px;
+}
+.foter_logo{
+    display: flex;
+    gap: 20px;
+}

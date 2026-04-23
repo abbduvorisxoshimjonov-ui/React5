@@ -1,0 +1,33 @@
+.card_h2{
+    text-align: center;
+    color: #FF6868;
+    margin-top: 130px;
+}
+.card_h1{
+    text-align: center;
+    font-size: 40px;
+}
+.useres_card{
+    border: 1px solid gray;
+    width: 230px;
+    height: 230px;
+    text-align: center;
+    align-items: center;
+    padding-top: 30px;
+    border: none;
+    box-shadow: 2px 10px 30px 0px #0000001A;
+    border-radius: 40px;
+
+}
+.user_img{
+        width: 100px;
+height: 100px;
+top: 1445px;
+left: 242px;
+angle: 0 deg;
+opacity: 1;
+background: #C1F1C6;
+border-radius: 100%;
+padding: 10px;
+
+}

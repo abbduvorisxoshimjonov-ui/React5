@@ -1,0 +1,35 @@
+.spac_h3{
+    color: #FF6868;
+    font-size: 23px;
+}
+.spac_h1{
+    font-size: 45px;
+}
+.spac_img1{
+   background-color: #EFEFEF;
+   padding: 15px;
+   border-radius: 999px;
+}
+.spac_img2{
+    background-color: #39DB4A;
+    padding: 15px;
+    border-radius: 999px;
+}
+.spac_title{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 190px;
+    margin-top: 50px;
+}
+.icon{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    padding-top: 70px;
+}
+.spac_texts{
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}

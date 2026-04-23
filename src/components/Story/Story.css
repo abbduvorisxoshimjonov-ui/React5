@@ -1,0 +1,36 @@
+.sto_btn {
+  width: 100px;
+  padding: 10px 15px;
+  border-radius: 40px;
+  border: none;
+  background-color: #39db4a;
+  color: white;
+}
+.sto_text {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+.sto_h3 {
+  color: #ff6868;
+}
+.sto_card {
+  box-shadow: 7px 12px 43px 0px #00000024;
+  width: 250px;
+  height: 250px;
+  border-radius: 30px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin: auto;
+  padding-top: 35px;
+}
+.user_text {
+  width: 60%;
+  color: #5FE26C;
+}
+.stor_h3{
+    color: #5FE26C;
+}
